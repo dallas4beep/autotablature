@@ -14,7 +14,8 @@
         "visualstudioexptteam.vscodeintellicode",
         "ryanluker.vscode-coverage-gutters",
         "yzhang.markdown-all-in-one",
-        "eamodio.gitlens"
+        "eamodio.gitlens",
+        "deltaxml.xslt-xpath"
       ],
       "settings": {
         "python.defaultInterpreterPath": "/usr/local/bin/python",
